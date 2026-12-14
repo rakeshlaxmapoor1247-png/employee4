@@ -1,0 +1,6 @@
+dept_id,dept_name,location,budget
+DEPT-01,Engineering,Bengaluru,5000000
+DEPT-02,Sales,Mumbai,3000000
+DEPT-03,Marketing,Delhi,2000000
+DEPT-04,HR,Hyderabad,1200000
+DEPT-05,Finance,Chennai,1800000

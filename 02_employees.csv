@@ -1,0 +1,7 @@
+emp_id,emp_name,dept_id,role,salary,hire_date
+EMP-101,Aarav Sharma,DEPT-01,Data Engineer,1400000,2023-03-15
+EMP-102,Priya Nair,DEPT-01,Senior Engineer,1800000,2022-07-01
+EMP-103,Rohan Verma,DEPT-02,Account Executive,950000,2024-01-10
+EMP-104,Sneha Reddy,DEPT-03,Marketing Lead,1100000,2023-09-20
+EMP-105,Vikram Joshi,DEPT-04,HR Manager,1050000,2021-11-05
+EMP-106,Ananya Das,DEPT-05,Financial Analyst,1000000,2024-04-12

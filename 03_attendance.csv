@@ -1,0 +1,7 @@
+att_id,emp_id,work_date,hours_worked,status
+ATT-01,EMP-101,2026-12-01,8.5,Present
+ATT-02,EMP-102,2026-12-01,9.0,Present
+ATT-03,EMP-103,2026-12-01,0.0,Leave
+ATT-04,EMP-101,2026-12-02,8.0,Present
+ATT-05,EMP-104,2026-12-02,7.5,Present
+ATT-06,EMP-105,2026-12-02,8.0,Present

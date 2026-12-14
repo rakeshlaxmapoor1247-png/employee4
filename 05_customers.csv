@@ -1,0 +1,6 @@
+customer_id,customer_name,city,tier,signup_date
+CUST-101,Kiran Kumar,Hyderabad,Gold,2025-02-10
+CUST-102,Meera Iyer,Bengaluru,Platinum,2024-08-19
+CUST-103,Arjun Mehta,Pune,Silver,2026-01-05
+CUST-104,Divya Menon,Mumbai,Gold,2025-06-22
+CUST-105,Siddharth Rao,Delhi,Silver,2026-03-14

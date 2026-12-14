@@ -1,0 +1,6 @@
+product_id,product_name,category,unit_price,stock_qty
+PROD-01,Laptop Pro 15,Electronics,75000,25
+PROD-02,Wireless Mouse,Electronics,1500,120
+PROD-03,Office Chair,Furniture,12000,40
+PROD-04,Standing Desk,Furniture,28000,15
+PROD-05,Noise Cancelling Headphones,Electronics,18000,50

@@ -1,0 +1,6 @@
+ticket_id,customer_id,assigned_emp_id,issue_type,resolution_hours,status
+TKT-01,CUST-101,EMP-101,Delivery Delay,4.5,Closed
+TKT-02,CUST-102,EMP-102,Billing Query,2.0,Closed
+TKT-03,CUST-103,EMP-101,Product Defect,12.0,Closed
+TKT-04,CUST-104,EMP-104,Refund Request,6.5,Open
+TKT-05,CUST-101,EMP-102,Warranty Claim,3.0,Closed
