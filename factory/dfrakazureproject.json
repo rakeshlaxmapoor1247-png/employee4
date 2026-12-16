@@ -1,0 +1,16 @@
+{
+	"name": "dfrakazureproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "60be688d-3d7e-4b90-9b1e-02d07bb8504e",
+		"tenantId": "b3b07a82-0aa9-4c14-8e82-d170df8b1cec"
+	}
+}
