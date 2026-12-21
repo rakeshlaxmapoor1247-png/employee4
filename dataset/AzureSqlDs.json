@@ -1,0 +1,12 @@
+{
+	"name": "AzureSqlDs",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureSqlLs",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": []
+	}
+}
